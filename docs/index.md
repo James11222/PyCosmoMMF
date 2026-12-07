@@ -26,7 +26,7 @@ changelog
 
 PyCosmoMMF is a package for identifying structures in the Cosmic Web from a
 given overdensity field. Version 2.0 includes a gpu backend for running the code
-with NVIDIA GPUs.
+with NVIDIA GPUs. This code is an open source version of the NEXUS/NEXUS+ algorithm described in [Cautun et al. 2013](https://academic.oup.com/mnras/article/429/2/1286/1038906).
 
 ### Authors
 
