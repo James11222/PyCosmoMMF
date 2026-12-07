@@ -26,3 +26,5 @@
 [rtd-link]:                 https://pycosmommf.readthedocs.io/en/latest/?badge=latest
 
 <!-- prettier-ignore-end -->
+
+This code is an open source version of the NEXUS/NEXUS+ algorithm described in [Cautun et al. 2013](https://academic.oup.com/mnras/article/429/2/1286/1038906).
