@@ -1,7 +1,7 @@
 ## Basic Use
 
 Nexus Pipeline for analyzing the effects of baryonic matter on cosmological
-structures in IllustrisTNG simulations
+structures in IllustrisTNG simulations. This code is an open source version of the NEXUS/NEXUS+ algorithm described in [Cautun et al. 2013](https://academic.oup.com/mnras/article/429/2/1286/1038906).
 
 The `PyCosmoMMF` package contains the algorithms necessary for a Multiscale
 Morphological Analysis (MMF) of cosmological simulations. The purpose of this
